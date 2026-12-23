@@ -2,17 +2,21 @@ import { getPlayers, saveGameResult } from '../lib/storage.js';
 import { escapeHtml, randomItem, shuffle, pageHeading } from '../lib/ui.js';
 
 const modes = {
-  mr: ['🕵️', 'Mr. Footballer', 'One player gets a similar footballer and does not know they are the odd one out.'],
+  mr: ['🕵️', 'Mr. Footballer', 'Mystery players get a similar footballer without knowing they are the odd ones out.'],
   imposter: ['🎭', 'Imposter', 'Imposters know their role and must bluff with a similar footballer.'],
-  custom: ['⚙', 'Custom game', 'Choose the number of imposters before the first reveal.'],
+  custom: ['⚙', 'Custom game', 'Set how many imposters join the round before the first reveal.'],
 };
+const starterNames = 'Aarav\nMaya\nRohan\nSam';
 let game = fresh();
 let timer;
 
 function fresh() {
-  return { phase: 'setup', mode: 'mr', players: [], alive: [], imposters: [], target: null, oddIdentity: null, revealIndex: 0, revealed: false, votes: {}, voteIndex: 0, round: 1, seconds: 60, timerOn: false, saved: false };
+  return { phase: 'setup', mode: 'mr', setupNames: starterNames, imposterCount: 1, players: [], alive: [], imposters: [], target: null, oddIdentity: null, revealIndex: 0, revealed: false, votes: {}, voteIndex: 0, round: 1, seconds: 60, timerOn: false, saved: false };
 }
 function live() { return game.players.filter((player) => game.alive.includes(player.id)); }
+function imposterOptions() {
+  return [1, 2, 3].map((count) => `<option value="${count}" ${game.imposterCount === count ? 'selected' : ''}>${count} imposter${count === 1 ? '' : 's'}</option>`).join('');
+}
 function finish(winner, eliminated = '') {
   game.phase = 'finished'; game.winner = winner; game.timerOn = false; clearInterval(timer);
   if (!game.saved) {
@@ -29,10 +33,10 @@ function deal(form) {
   const pool = getPlayers();
   const target = randomItem(pool);
   const neighbours = pool.filter((player) => player.name !== target.name && player.positions.some((position) => target.positions.includes(position)));
-  const count = game.mode === 'custom' ? Math.min(Number(data.get('imposters')) || 1, Math.floor(unique.length / 2)) : 1;
+  const count = Math.min(Number(data.get('imposters')) || game.imposterCount || 1, Math.floor(unique.length / 2));
   const players = unique.map((name, index) => ({ id: 'p' + index, name }));
   const imposters = shuffle(players).slice(0, count).map((player) => player.id);
-  game = { ...fresh(), mode: game.mode, phase: 'reveal', players, alive: players.map((player) => player.id), imposters, target, oddIdentity: randomItem(neighbours.length ? neighbours : pool.filter((player) => player.name !== target.name)) };
+  game = { ...fresh(), mode: game.mode, imposterCount: count, setupNames: game.setupNames, phase: 'reveal', players, alive: players.map((player) => player.id), imposters, target, oddIdentity: randomItem(neighbours.length ? neighbours : pool.filter((player) => player.name !== target.name)) };
 }
 function revealPanel() {
   const player = game.players[game.revealIndex];
@@ -76,13 +80,17 @@ export function renderGame() {
   if (game.phase === 'voting') return heading + votingPanel();
   if (game.phase === 'tally') return heading + tallyPanel();
   if (game.phase === 'finished') return heading + finishedPanel();
-  return `${heading}<div class="choice-grid">${Object.entries(modes).map(([id, mode]) => `<button class="choice-card ${game.mode === id ? 'selected' : ''}" data-action="mode" data-mode="${id}"><span class="choice-icon">${mode[0]}</span><strong>${mode[1]}</strong><p>${mode[2]}</p></button>`).join('')}</div><form class="panel game-setup-panel" data-form="setup"><div class="panel-heading"><div><span class="eyebrow">SET UP YOUR ROOM</span><h2>Who’s playing?</h2></div><span class="rating-pill">4–16 PLAYERS</span></div><div class="form-grid"><label class="field"><span class="field-label">Player names</span><textarea class="textarea" name="names" required>Aarav
-Maya
-Rohan
-Sam</textarea><span class="field-hint">One name per line. Names stay local to this device.</span></label><div class="setup-options"><label class="field"><span class="field-label">Imposters</span><select class="select" name="imposters" ${game.mode === 'custom' ? '' : 'disabled'}><option value="1">1 imposter</option><option value="2">2 imposters</option><option value="3">3 imposters</option></select></label><div class="alert"><strong>Pass the phone:</strong> everyone looks away while the next player reveals their role.</div><button class="button button-primary button-large" type="submit">Deal the identities →</button></div></div></form>`;
+  return `${heading}<div class="choice-grid">${Object.entries(modes).map(([id, mode]) => `<button class="choice-card ${game.mode === id ? 'selected' : ''}" data-action="mode" data-mode="${id}"><span class="choice-icon">${mode[0]}</span><strong>${mode[1]}</strong><p>${mode[2]}</p></button>`).join('')}</div><form class="panel game-setup-panel" data-form="setup"><div class="panel-heading"><div><span class="eyebrow">SET UP YOUR ROOM</span><h2>Who’s playing?</h2></div><span class="rating-pill">4–16 PLAYERS</span></div><div class="form-grid"><label class="field"><span class="field-label">Player names</span><textarea class="textarea" name="names" required>${escapeHtml(game.setupNames)}</textarea><span class="field-hint">One name per line. Names stay local to this device.</span></label><div class="setup-options"><label class="field"><span class="field-label">Imposters</span><select class="select" name="imposters">${imposterOptions()}</select><span class="field-hint">Choose how many players get the odd role. At least half the group stays on the fan side.</span></label><div class="alert"><strong>Pass the phone:</strong> everyone looks away while the next player reveals their role.</div><button class="button button-primary button-large" type="submit">Deal the identities →</button></div></div></form>`;
 }
 
 export const gameActions = {
+  change(target) {
+    if (target.name === 'imposters') game.imposterCount = Number(target.value) || 1;
+    return true;
+  },
+  input(target) {
+    if (target.name === 'names') game.setupNames = target.value;
+  },
   click(action, target) {
     if (action === 'mode') game.mode = target.dataset.mode;
     if (action === 'reveal') game.revealed = true;
