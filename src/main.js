@@ -171,8 +171,9 @@ root.addEventListener('submit', (event) => {
 });
 
 root.addEventListener('change', (event) => {
-  const feature = activeFeature();
-  if (feature?.actions?.change?.(event.target, notify) !== false) render();
+  const change = activeFeature()?.actions?.change;
+  if (!change) return;
+  if (change(event.target, notify) !== false) render();
 });
 
 root.addEventListener('input', (event) => {
