@@ -1,0 +1,8669 @@
+[
+  {
+    "name": "Cristiano Ronaldo",
+    "nation": "POR",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Al Nassr",
+      "Juventus",
+      "Real Madrid",
+      "Manchester United",
+      "Sporting CP"
+    ],
+    "born": 1985,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "aerial",
+      "speed",
+      "dribbler",
+      "leader",
+      "freekick"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Lionel Messi",
+    "nation": "ARG",
+    "positions": [
+      "RW",
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Paris Saint-Germain",
+      "Barcelona"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "goalscorer",
+      "freekick",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Neymar",
+    "nation": "BRA",
+    "positions": [
+      "LW",
+      "AM"
+    ],
+    "clubs": [
+      "Santos",
+      "Al Hilal",
+      "Paris Saint-Germain",
+      "Barcelona"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Kylian Mbappé",
+    "nation": "FRA",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Paris Saint-Germain",
+      "Monaco"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Erling Haaland",
+    "nation": "NOR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Borussia Dortmund",
+      "Red Bull Salzburg",
+      "Molde"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "power",
+      "speed",
+      "poacher"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Mohamed Salah",
+    "nation": "EGY",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "clubs": [
+      "Trabzonspor",
+      "Liverpool",
+      "Roma",
+      "Fiorentina",
+      "Chelsea",
+      "Basel"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Kevin De Bruyne",
+    "nation": "BEL",
+    "positions": [
+      "CM",
+      "AM"
+    ],
+    "clubs": [
+      "Napoli",
+      "Manchester City",
+      "Wolfsburg",
+      "Werder Bremen",
+      "Chelsea",
+      "Genk"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Vinícius Júnior",
+    "nation": "BRA",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Flamengo"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Jude Bellingham",
+    "nation": "ENG",
+    "positions": [
+      "CM",
+      "AM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Borussia Dortmund",
+      "Birmingham City"
+    ],
+    "born": 2003,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "goalscorer",
+      "leader",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Harry Kane",
+    "nation": "ENG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Tottenham Hotspur",
+      "Leicester City"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "passer",
+      "longshot",
+      "leader"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Robert Lewandowski",
+    "nation": "POL",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Chicago Fire",
+      "Barcelona",
+      "Bayern Munich",
+      "Borussia Dortmund",
+      "Lech Poznań"
+    ],
+    "born": 1988,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Luka Modrić",
+    "nation": "CRO",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Real Madrid",
+      "Tottenham Hotspur",
+      "Dinamo Zagreb"
+    ],
+    "born": 1985,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Lamine Yamal",
+    "nation": "ESP",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Barcelona"
+    ],
+    "born": 2007,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Pedri",
+    "nation": "ESP",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Las Palmas"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "dribbler"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Gavi",
+    "nation": "ESP",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Barcelona"
+    ],
+    "born": 2004,
+    "active": true,
+    "styles": [
+      "tenacious",
+      "passer",
+      "boxtobox"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Rodri",
+    "nation": "ESP",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Manchester City",
+      "Atlético Madrid",
+      "Villarreal"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "anchor",
+      "passer",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Ousmane Dembélé",
+    "nation": "FRA",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Barcelona",
+      "Borussia Dortmund",
+      "Rennes"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "flair",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Raphinha",
+    "nation": "BRA",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Leeds United",
+      "Rennes",
+      "Sporting CP"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "goalscorer",
+      "freekick",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Julián Álvarez",
+    "nation": "ARG",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Manchester City",
+      "River Plate"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "tenacious",
+      "poacher"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Lautaro Martínez",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Racing Club"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "tenacious",
+      "poacher",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Emiliano Martínez",
+    "nation": "ARG",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Aston Villa",
+      "Arsenal"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "leader",
+      "penaltysaver"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Enzo Fernández",
+    "nation": "ARG",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Chelsea",
+      "Benfica",
+      "River Plate"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "passer",
+      "boxtobox"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Alexis Mac Allister",
+    "nation": "ARG",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Brighton",
+      "Boca Juniors"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "passer",
+      "boxtobox"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Rodrigo De Paul",
+    "nation": "ARG",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Atlético Madrid",
+      "Udinese",
+      "Valencia",
+      "Racing Club"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "tenacious",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Cristian Romero",
+    "nation": "ARG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Tottenham Hotspur",
+      "Atalanta",
+      "Genoa"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Alejandro Garnacho",
+    "nation": "ARG",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Aston Villa",
+      "Chelsea",
+      "Manchester United"
+    ],
+    "born": 2004,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ángel Di María",
+    "nation": "ARG",
+    "positions": [
+      "RW",
+      "LW",
+      "AM"
+    ],
+    "clubs": [
+      "Rosario Central",
+      "Benfica",
+      "Juventus",
+      "Paris Saint-Germain",
+      "Manchester United",
+      "Real Madrid"
+    ],
+    "born": 1988,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "flair"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Paulo Dybala",
+    "nation": "ARG",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Roma",
+      "Juventus",
+      "Palermo"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "freekick",
+      "playmaker"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Sergio Agüero",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Manchester City",
+      "Atlético Madrid",
+      "Independiente"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "speed"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Gonzalo Higuaín",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Juventus",
+      "Chelsea",
+      "Napoli",
+      "Real Madrid",
+      "River Plate",
+      "AC Milan"
+    ],
+    "born": 1987,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "power"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Carlos Tevez",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Boca Juniors",
+      "Juventus",
+      "Manchester City",
+      "Manchester United",
+      "West Ham United",
+      "Corinthians"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "tenacious",
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Javier Mascherano",
+    "nation": "ARG",
+    "positions": [
+      "DM",
+      "CB"
+    ],
+    "clubs": [
+      "Estudiantes",
+      "Barcelona",
+      "Liverpool",
+      "West Ham United",
+      "Corinthians",
+      "River Plate"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "leader",
+      "anchor"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Javier Zanetti",
+    "nation": "ARG",
+    "positions": [
+      "RB",
+      "DM"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Banfield"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "stamina"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Juan Román Riquelme",
+    "nation": "ARG",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Boca Juniors",
+      "Villarreal",
+      "Barcelona"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "freekick"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Gabriel Batistuta",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Roma",
+      "Fiorentina",
+      "Boca Juniors",
+      "River Plate"
+    ],
+    "born": 1969,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "power",
+      "longshot",
+      "aerial"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Hernán Crespo",
+    "nation": "ARG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Parma",
+      "Inter Milan",
+      "Chelsea",
+      "AC Milan",
+      "Lazio",
+      "River Plate"
+    ],
+    "born": 1975,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "aerial"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Diego Maradona",
+    "nation": "ARG",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Newell's Old Boys",
+      "Sevilla",
+      "Napoli",
+      "Barcelona",
+      "Boca Juniors",
+      "Argentinos Juniors"
+    ],
+    "born": 1960,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "flair",
+      "freekick",
+      "leader"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Alfredo Di Stéfano",
+    "nation": "ARG",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Espanyol",
+      "Real Madrid",
+      "Millonarios",
+      "River Plate"
+    ],
+    "born": 1926,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "playmaker",
+      "leader",
+      "stamina"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Mario Kempes",
+    "nation": "ARG",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Valencia",
+      "River Plate",
+      "Rosario Central"
+    ],
+    "born": 1954,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "longshot",
+      "power"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Daniel Passarella",
+    "nation": "ARG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "River Plate",
+      "Inter Milan",
+      "Fiorentina"
+    ],
+    "born": 1953,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "freekick",
+      "aerial"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Pelé",
+    "nation": "BRA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "New York Cosmos",
+      "Santos"
+    ],
+    "born": 1940,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "dribbler",
+      "flair",
+      "aerial",
+      "playmaker"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Garrincha",
+    "nation": "BRA",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Botafogo",
+      "Corinthians"
+    ],
+    "born": 1933,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "speed"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Zico",
+    "nation": "BRA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Udinese",
+      "Kashima Antlers"
+    ],
+    "born": 1953,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "freekick",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Sócrates",
+    "nation": "BRA",
+    "positions": [
+      "CM",
+      "AM"
+    ],
+    "clubs": [
+      "Corinthians",
+      "Fiorentina",
+      "Flamengo",
+      "Santos"
+    ],
+    "born": 1954,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "leader",
+      "flair"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Romário",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Vasco da Gama",
+      "Flamengo",
+      "Barcelona",
+      "PSV Eindhoven",
+      "Valencia"
+    ],
+    "born": 1966,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Bebeto",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Vasco da Gama",
+      "Deportivo La Coruña"
+    ],
+    "born": 1964,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ronaldo Nazário",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Corinthians",
+      "AC Milan",
+      "Real Madrid",
+      "Inter Milan",
+      "Barcelona",
+      "PSV Eindhoven",
+      "Cruzeiro"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "speed",
+      "dribbler",
+      "power"
+    ],
+    "honours": [
+      "W",
+      "B",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Ronaldinho",
+    "nation": "BRA",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Flamengo",
+      "AC Milan",
+      "Barcelona",
+      "Paris Saint-Germain",
+      "Grêmio",
+      "Atlético Mineiro"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Rivaldo",
+    "nation": "BRA",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "Olympiacos",
+      "AC Milan",
+      "Barcelona",
+      "Deportivo La Coruña",
+      "Palmeiras",
+      "Corinthians"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "longshot",
+      "freekick",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Kaká",
+    "nation": "BRA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Orlando City",
+      "Real Madrid",
+      "AC Milan",
+      "São Paulo"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "speed",
+      "longshot"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Adriano",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Inter Milan",
+      "Parma",
+      "Roma",
+      "São Paulo",
+      "Corinthians"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "power",
+      "longshot",
+      "goalscorer"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Robinho",
+    "nation": "BRA",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Santos",
+      "AC Milan",
+      "Manchester City",
+      "Real Madrid"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Roberto Carlos",
+    "nation": "BRA",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Corinthians",
+      "Fenerbahçe",
+      "Real Madrid",
+      "Inter Milan",
+      "Palmeiras"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "speed",
+      "freekick",
+      "longshot",
+      "attackingfullback"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Cafu",
+    "nation": "BRA",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Roma",
+      "São Paulo",
+      "Palmeiras"
+    ],
+    "born": 1970,
+    "active": false,
+    "styles": [
+      "stamina",
+      "speed",
+      "attackingfullback",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Dani Alves",
+    "nation": "BRA",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "Pumas",
+      "São Paulo",
+      "Paris Saint-Germain",
+      "Juventus",
+      "Barcelona",
+      "Sevilla"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "attackingfullback",
+      "passer",
+      "flair",
+      "stamina"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Marcelo",
+    "nation": "BRA",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Olympiacos",
+      "Real Madrid"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "attackingfullback",
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Thiago Silva",
+    "nation": "BRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Porto",
+      "Fluminense",
+      "Chelsea",
+      "Paris Saint-Germain",
+      "AC Milan"
+    ],
+    "born": 1984,
+    "active": true,
+    "styles": [
+      "leader",
+      "passer",
+      "tackler",
+      "aerial"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "David Luiz",
+    "nation": "BRA",
+    "positions": [
+      "CB",
+      "DM"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Arsenal",
+      "Chelsea",
+      "Paris Saint-Germain",
+      "Benfica"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "passer",
+      "flair",
+      "freekick",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Lúcio",
+    "nation": "BRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Juventus",
+      "Inter Milan",
+      "Bayern Munich",
+      "Bayer Leverkusen"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "tackler",
+      "power",
+      "leader",
+      "aerial"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Marquinhos",
+    "nation": "BRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Roma",
+      "Corinthians"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "tackler",
+      "leader",
+      "speed"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Éder Militão",
+    "nation": "BRA",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Porto",
+      "São Paulo"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "speed",
+      "tackler",
+      "aerial"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Casemiro",
+    "nation": "BRA",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Manchester United",
+      "Real Madrid",
+      "Porto",
+      "São Paulo"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "anchor",
+      "tackler",
+      "aerial",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Fabinho",
+    "nation": "BRA",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Al Ittihad",
+      "Liverpool",
+      "Monaco"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "anchor",
+      "tackler",
+      "passer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Fred",
+    "nation": "BRA",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Manchester United",
+      "Shakhtar Donetsk"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "tenacious"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Bruno Guimarães",
+    "nation": "BRA",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Newcastle United",
+      "Lyon"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "passer",
+      "boxtobox",
+      "tenacious"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Philippe Coutinho",
+    "nation": "BRA",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "Vasco da Gama",
+      "Aston Villa",
+      "Bayern Munich",
+      "Barcelona",
+      "Liverpool",
+      "Inter Milan"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "longshot",
+      "dribbler",
+      "playmaker"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Roberto Firmino",
+    "nation": "BRA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Al Sadd",
+      "Al Ahli",
+      "Liverpool",
+      "Hoffenheim"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "tenacious",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Gabriel Jesus",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Arsenal",
+      "Manchester City",
+      "Palmeiras"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "tenacious",
+      "dribbler",
+      "poacher"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Richarlison",
+    "nation": "BRA",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Tottenham Hotspur",
+      "Everton",
+      "Watford",
+      "Fluminense"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "aerial",
+      "tenacious",
+      "goalscorer"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Rodrygo",
+    "nation": "BRA",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Santos"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "speed",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Endrick",
+    "nation": "BRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Lyon",
+      "Palmeiras"
+    ],
+    "born": 2006,
+    "active": true,
+    "styles": [
+      "power",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Hulk",
+    "nation": "BRA",
+    "positions": [
+      "RW",
+      "ST"
+    ],
+    "clubs": [
+      "Atlético Mineiro",
+      "Shanghai Port",
+      "Zenit",
+      "Porto"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "power",
+      "longshot",
+      "freekick"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Alisson Becker",
+    "nation": "BRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Roma",
+      "Internacional"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "passer"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ederson",
+    "nation": "BRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Manchester City",
+      "Benfica"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "sweeper",
+      "passer"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Júlio César",
+    "nation": "BRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Benfica",
+      "Queens Park Rangers",
+      "Inter Milan"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "shotstopper"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Iker Casillas",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Porto",
+      "Real Madrid"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes",
+      "leader",
+      "penaltysaver"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Víctor Valdés",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Middlesbrough",
+      "Manchester United",
+      "Barcelona"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "sweeper",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "David de Gea",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Fiorentina",
+      "Manchester United",
+      "Atlético Madrid"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Unai Simón",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Athletic Club"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "sweeper"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "David Raya",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Brentford",
+      "Blackburn Rovers"
+    ],
+    "born": 1995,
+    "active": true,
+    "styles": [
+      "sweeper",
+      "passer",
+      "shotstopper"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Pepe Reina",
+    "nation": "ESP",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Como",
+      "Aston Villa",
+      "AC Milan",
+      "Napoli",
+      "Bayern Munich",
+      "Liverpool",
+      "Villarreal",
+      "Barcelona"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "passer",
+      "penaltysaver"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Sergio Ramos",
+    "nation": "ESP",
+    "positions": [
+      "CB",
+      "RB"
+    ],
+    "clubs": [
+      "Monterrey",
+      "Sevilla",
+      "Paris Saint-Germain",
+      "Real Madrid"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "leader",
+      "aerial",
+      "tackler",
+      "goalscorer",
+      "tenacious"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Carles Puyol",
+    "nation": "ESP",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Barcelona"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "tenacious",
+      "aerial"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Gerard Piqué",
+    "nation": "ESP",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Real Zaragoza",
+      "Manchester United"
+    ],
+    "born": 1987,
+    "active": false,
+    "styles": [
+      "passer",
+      "aerial",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Jordi Alba",
+    "nation": "ESP",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Barcelona",
+      "Valencia"
+    ],
+    "born": 1989,
+    "active": false,
+    "styles": [
+      "attackingfullback",
+      "speed",
+      "stamina"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Marc Cucurella",
+    "nation": "ESP",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Chelsea",
+      "Brighton",
+      "Getafe",
+      "Barcelona"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "stamina",
+      "tenacious"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Dani Carvajal",
+    "nation": "ESP",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Bayer Leverkusen"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "stamina"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "César Azpilicueta",
+    "nation": "ESP",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "clubs": [
+      "Sevilla",
+      "Atlético Madrid",
+      "Chelsea",
+      "Marseille",
+      "Osasuna"
+    ],
+    "born": 1989,
+    "active": true,
+    "styles": [
+      "tackler",
+      "leader",
+      "stamina"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Pau Cubarsí",
+    "nation": "ESP",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Barcelona"
+    ],
+    "born": 2007,
+    "active": true,
+    "styles": [
+      "passer",
+      "tackler"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Xavi Hernández",
+    "nation": "ESP",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Al Sadd",
+      "Barcelona"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "passer",
+      "playmaker",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Andrés Iniesta",
+    "nation": "ESP",
+    "positions": [
+      "CM",
+      "AM"
+    ],
+    "clubs": [
+      "Vissel Kobe",
+      "Barcelona"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Sergio Busquets",
+    "nation": "ESP",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Barcelona"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "anchor",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Xabi Alonso",
+    "nation": "ESP",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Real Madrid",
+      "Liverpool",
+      "Real Sociedad"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "passer",
+      "longshot",
+      "anchor"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Cesc Fàbregas",
+    "nation": "ESP",
+    "positions": [
+      "CM",
+      "AM"
+    ],
+    "clubs": [
+      "Como",
+      "Monaco",
+      "Chelsea",
+      "Barcelona",
+      "Arsenal"
+    ],
+    "born": 1987,
+    "active": false,
+    "styles": [
+      "passer",
+      "playmaker"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "David Silva",
+    "nation": "ESP",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Real Sociedad",
+      "Manchester City",
+      "Valencia"
+    ],
+    "born": 1986,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "dribbler"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Juan Mata",
+    "nation": "ESP",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Vissel Kobe",
+      "Galatasaray",
+      "Manchester United",
+      "Chelsea",
+      "Valencia"
+    ],
+    "born": 1988,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "freekick"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Isco",
+    "nation": "ESP",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Real Betis",
+      "Sevilla",
+      "Real Madrid",
+      "Málaga",
+      "Valencia"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Thiago Alcântara",
+    "nation": "ESP",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Bayern Munich",
+      "Barcelona"
+    ],
+    "born": 1991,
+    "active": false,
+    "styles": [
+      "passer",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Dani Olmo",
+    "nation": "ESP",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Barcelona",
+      "RB Leipzig",
+      "Dinamo Zagreb"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Fabián Ruiz",
+    "nation": "ESP",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Napoli",
+      "Real Betis"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "passer",
+      "longshot"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Nico Williams",
+    "nation": "ESP",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Athletic Club"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ferran Torres",
+    "nation": "ESP",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Manchester City",
+      "Valencia"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "poacher"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Álvaro Morata",
+    "nation": "ESP",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Como",
+      "Galatasaray",
+      "AC Milan",
+      "Atlético Madrid",
+      "Chelsea",
+      "Juventus",
+      "Real Madrid"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "aerial",
+      "poacher",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "David Villa",
+    "nation": "ESP",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Vissel Kobe",
+      "New York City",
+      "Atlético Madrid",
+      "Barcelona",
+      "Valencia",
+      "Real Zaragoza"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "longshot"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Fernando Torres",
+    "nation": "ESP",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Sagan Tosu",
+      "Atlético Madrid",
+      "AC Milan",
+      "Chelsea",
+      "Liverpool"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "poacher"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Raúl",
+    "nation": "ESP",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "New York Cosmos",
+      "Al Sadd",
+      "Schalke 04",
+      "Real Madrid"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Fernando Hierro",
+    "nation": "ESP",
+    "positions": [
+      "CB",
+      "DM"
+    ],
+    "clubs": [
+      "Bolton Wanderers",
+      "Al Rayyan",
+      "Real Madrid",
+      "Real Valladolid"
+    ],
+    "born": 1968,
+    "active": false,
+    "styles": [
+      "leader",
+      "passer",
+      "freekick",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Gianluigi Buffon",
+    "nation": "ITA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Parma",
+      "Juventus",
+      "Paris Saint-Germain"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "leader",
+      "reflexes"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Gianluigi Donnarumma",
+    "nation": "ITA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Paris Saint-Germain",
+      "AC Milan"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes",
+      "penaltysaver"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Dino Zoff",
+    "nation": "ITA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Juventus",
+      "Napoli",
+      "Udinese"
+    ],
+    "born": 1942,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Paolo Maldini",
+    "nation": "ITA",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "clubs": [
+      "AC Milan"
+    ],
+    "born": 1968,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "reader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Franco Baresi",
+    "nation": "ITA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "AC Milan"
+    ],
+    "born": 1960,
+    "active": false,
+    "styles": [
+      "leader",
+      "reader",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Fabio Cannavaro",
+    "nation": "ITA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Al Ahli",
+      "Juventus",
+      "Real Madrid",
+      "Inter Milan",
+      "Parma",
+      "Napoli"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "tackler",
+      "leader",
+      "reader"
+    ],
+    "honours": [
+      "W",
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Alessandro Nesta",
+    "nation": "ITA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Lazio"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "tackler",
+      "reader"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Giorgio Chiellini",
+    "nation": "ITA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Los Angeles FC",
+      "Juventus",
+      "Fiorentina"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "leader",
+      "aerial"
+    ],
+    "honours": [
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Leonardo Bonucci",
+    "nation": "ITA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Union Berlin",
+      "Juventus",
+      "AC Milan",
+      "Bari"
+    ],
+    "born": 1987,
+    "active": false,
+    "styles": [
+      "passer",
+      "leader",
+      "reader"
+    ],
+    "honours": [
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Gianluca Zambrotta",
+    "nation": "ITA",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Barcelona",
+      "Juventus",
+      "Bari"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "attackingfullback",
+      "stamina"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Andrea Pirlo",
+    "nation": "ITA",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "New York City",
+      "Juventus",
+      "AC Milan",
+      "Inter Milan",
+      "Brescia"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "passer",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Gennaro Gattuso",
+    "nation": "ITA",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Rangers",
+      "Salernitana"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "anchor"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Daniele De Rossi",
+    "nation": "ITA",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Boca Juniors",
+      "Roma"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "tackler",
+      "leader",
+      "longshot"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Marco Verratti",
+    "nation": "ITA",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Al Duhail",
+      "Al Arabi",
+      "Paris Saint-Germain",
+      "Pescara"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "passer",
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Jorginho",
+    "nation": "ITA",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Flamengo",
+      "Arsenal",
+      "Chelsea",
+      "Napoli",
+      "Hellas Verona"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "passer",
+      "anchor"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Nicolò Barella",
+    "nation": "ITA",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Cagliari"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "tenacious",
+      "passer"
+    ],
+    "honours": [
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Francesco Totti",
+    "nation": "ITA",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Roma"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "longshot",
+      "flair",
+      "leader"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Alessandro Del Piero",
+    "nation": "ITA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Sydney FC",
+      "Juventus"
+    ],
+    "born": 1974,
+    "active": false,
+    "styles": [
+      "freekick",
+      "flair",
+      "goalscorer",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Roberto Baggio",
+    "nation": "ITA",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Brescia",
+      "Inter Milan",
+      "Bologna",
+      "AC Milan",
+      "Juventus",
+      "Fiorentina"
+    ],
+    "born": 1967,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "freekick",
+      "playmaker"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Filippo Inzaghi",
+    "nation": "ITA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Juventus",
+      "Atalanta",
+      "Parma"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Christian Vieri",
+    "nation": "ITA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Atalanta",
+      "AC Milan",
+      "Inter Milan",
+      "Lazio",
+      "Atlético Madrid",
+      "Juventus"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "power",
+      "aerial",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Ciro Immobile",
+    "nation": "ITA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Bologna",
+      "Beşiktaş",
+      "Lazio",
+      "Borussia Dortmund",
+      "Torino",
+      "Sevilla"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "poacher",
+      "goalscorer",
+      "speed"
+    ],
+    "honours": [
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Paolo Rossi",
+    "nation": "ITA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Hellas Verona",
+      "AC Milan",
+      "Juventus",
+      "Vicenza"
+    ],
+    "born": 1956,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Mario Balotelli",
+    "nation": "ITA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Genoa",
+      "Marseille",
+      "Liverpool",
+      "AC Milan",
+      "Manchester City",
+      "Inter Milan"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "power",
+      "longshot",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Zinedine Zidane",
+    "nation": "FRA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Juventus",
+      "Bordeaux",
+      "Cannes"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "dribbler",
+      "flair",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Thierry Henry",
+    "nation": "FRA",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "New York Red Bulls",
+      "Barcelona",
+      "Arsenal",
+      "Juventus",
+      "Monaco"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Michel Platini",
+    "nation": "FRA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Juventus",
+      "Saint-Étienne",
+      "Nancy"
+    ],
+    "born": 1955,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "freekick",
+      "passer",
+      "goalscorer"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Raymond Kopa",
+    "nation": "FRA",
+    "positions": [
+      "AM",
+      "RW"
+    ],
+    "clubs": [
+      "Reims",
+      "Real Madrid",
+      "Angers"
+    ],
+    "born": 1931,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Just Fontaine",
+    "nation": "FRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Reims",
+      "Nice"
+    ],
+    "born": 1933,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Eric Cantona",
+    "nation": "FRA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Leeds United",
+      "Nîmes",
+      "Marseille",
+      "Auxerre"
+    ],
+    "born": 1966,
+    "active": false,
+    "styles": [
+      "flair",
+      "leader",
+      "playmaker",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 1
+  },
+  {
+    "name": "Patrick Vieira",
+    "nation": "FRA",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Inter Milan",
+      "Juventus",
+      "Arsenal",
+      "AC Milan",
+      "Cannes"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "tackler",
+      "power",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Claude Makélélé",
+    "nation": "FRA",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Chelsea",
+      "Real Madrid",
+      "Celta Vigo",
+      "Marseille",
+      "Nantes"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "anchor",
+      "tackler",
+      "reader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "N'Golo Kanté",
+    "nation": "FRA",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Fenerbahçe",
+      "Al Ittihad",
+      "Chelsea",
+      "Leicester City",
+      "Caen"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "stamina",
+      "tackler",
+      "anchor",
+      "tenacious"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Paul Pogba",
+    "nation": "FRA",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Monaco",
+      "Juventus",
+      "Manchester United"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "power",
+      "passer",
+      "flair",
+      "longshot"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Aurélien Tchouaméni",
+    "nation": "FRA",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Monaco",
+      "Bordeaux"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "anchor",
+      "tackler",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Eduardo Camavinga",
+    "nation": "FRA",
+    "positions": [
+      "CM",
+      "LB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Rennes"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "tackler",
+      "boxtobox"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Antoine Griezmann",
+    "nation": "FRA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Orlando City",
+      "Atlético Madrid",
+      "Barcelona",
+      "Real Sociedad"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "goalscorer",
+      "tenacious",
+      "freekick"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Karim Benzema",
+    "nation": "FRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Al Hilal",
+      "Al Ittihad",
+      "Real Madrid",
+      "Lyon"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "playmaker",
+      "flair"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Olivier Giroud",
+    "nation": "FRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Lille",
+      "Los Angeles FC",
+      "AC Milan",
+      "Chelsea",
+      "Arsenal",
+      "Montpellier"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "aerial",
+      "power",
+      "poacher"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "David Trezeguet",
+    "nation": "FRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "River Plate",
+      "Juventus",
+      "Monaco"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "poacher",
+      "aerial",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Nicolas Anelka",
+    "nation": "FRA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "West Bromwich Albion",
+      "Juventus",
+      "Chelsea",
+      "Bolton Wanderers",
+      "Fenerbahçe",
+      "Manchester City",
+      "Liverpool",
+      "Paris Saint-Germain",
+      "Real Madrid",
+      "Arsenal"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "speed",
+      "goalscorer"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Franck Ribéry",
+    "nation": "FRA",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Salernitana",
+      "Fiorentina",
+      "Bayern Munich",
+      "Marseille",
+      "Galatasaray"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "speed",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Kingsley Coman",
+    "nation": "FRA",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "clubs": [
+      "Al Nassr",
+      "Bayern Munich",
+      "Juventus",
+      "Paris Saint-Germain"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Michael Olise",
+    "nation": "FRA",
+    "positions": [
+      "RW",
+      "AM"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Crystal Palace",
+      "Reading"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Désiré Doué",
+    "nation": "FRA",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Rennes"
+    ],
+    "born": 2005,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Bradley Barcola",
+    "nation": "FRA",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Paris Saint-Germain",
+      "Lyon"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Lilian Thuram",
+    "nation": "FRA",
+    "positions": [
+      "RB",
+      "CB"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Juventus",
+      "Parma",
+      "Monaco"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "tackler",
+      "power",
+      "reader"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Marcel Desailly",
+    "nation": "FRA",
+    "positions": [
+      "CB",
+      "DM"
+    ],
+    "clubs": [
+      "Chelsea",
+      "AC Milan",
+      "Marseille",
+      "Nantes"
+    ],
+    "born": 1968,
+    "active": false,
+    "styles": [
+      "power",
+      "tackler",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Laurent Blanc",
+    "nation": "FRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Inter Milan",
+      "Marseille",
+      "Barcelona",
+      "Montpellier"
+    ],
+    "born": 1965,
+    "active": false,
+    "styles": [
+      "reader",
+      "passer",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Raphaël Varane",
+    "nation": "FRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Como",
+      "Manchester United",
+      "Real Madrid",
+      "Lens"
+    ],
+    "born": 1993,
+    "active": false,
+    "styles": [
+      "speed",
+      "reader",
+      "aerial"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ibrahima Konaté",
+    "nation": "FRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Liverpool",
+      "RB Leipzig"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "power",
+      "speed",
+      "tackler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "William Saliba",
+    "nation": "FRA",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Marseille",
+      "Saint-Étienne"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "reader",
+      "tackler",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Theo Hernández",
+    "nation": "FRA",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Al Hilal",
+      "AC Milan",
+      "Real Madrid",
+      "Atlético Madrid"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "attackingfullback",
+      "speed",
+      "power"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Hugo Lloris",
+    "nation": "FRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Los Angeles FC",
+      "Tottenham Hotspur",
+      "Lyon",
+      "Nice"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes",
+      "leader"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Fabien Barthez",
+    "nation": "FRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Nantes",
+      "Marseille",
+      "Manchester United",
+      "Monaco"
+    ],
+    "born": 1971,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "flair",
+      "reflexes"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Mike Maignan",
+    "nation": "FRA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Lille"
+    ],
+    "born": 1995,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "passer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Wayne Rooney",
+    "nation": "ENG",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Derby County",
+      "DC United",
+      "Everton",
+      "Manchester United"
+    ],
+    "born": 1985,
+    "active": false,
+    "styles": [
+      "power",
+      "goalscorer",
+      "tenacious",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "David Beckham",
+    "nation": "ENG",
+    "positions": [
+      "RW",
+      "CM"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "LA Galaxy",
+      "AC Milan",
+      "Real Madrid",
+      "Manchester United"
+    ],
+    "born": 1975,
+    "active": false,
+    "styles": [
+      "freekick",
+      "passer",
+      "stamina",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Steven Gerrard",
+    "nation": "ENG",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "LA Galaxy",
+      "Liverpool"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "longshot",
+      "leader",
+      "passer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Frank Lampard",
+    "nation": "ENG",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "New York City",
+      "Manchester City",
+      "Chelsea",
+      "West Ham United"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "longshot",
+      "goalscorer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Paul Scholes",
+    "nation": "ENG",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Manchester United"
+    ],
+    "born": 1974,
+    "active": false,
+    "styles": [
+      "passer",
+      "longshot",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Michael Owen",
+    "nation": "ENG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Stoke City",
+      "Manchester United",
+      "Newcastle United",
+      "Real Madrid",
+      "Liverpool"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "speed",
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Alan Shearer",
+    "nation": "ENG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Newcastle United",
+      "Blackburn Rovers",
+      "Southampton"
+    ],
+    "born": 1970,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "power",
+      "aerial",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Gary Lineker",
+    "nation": "ENG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Tottenham Hotspur",
+      "Barcelona",
+      "Everton",
+      "Leicester City"
+    ],
+    "born": 1960,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Bobby Charlton",
+    "nation": "ENG",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Preston North End",
+      "Manchester United"
+    ],
+    "born": 1937,
+    "active": false,
+    "styles": [
+      "longshot",
+      "leader",
+      "playmaker"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Bobby Moore",
+    "nation": "ENG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Fulham",
+      "West Ham United"
+    ],
+    "born": 1941,
+    "active": false,
+    "styles": [
+      "reader",
+      "leader",
+      "tackler"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Geoff Hurst",
+    "nation": "ENG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Stoke City",
+      "West Ham United"
+    ],
+    "born": 1941,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "aerial",
+      "power"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Gordon Banks",
+    "nation": "ENG",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Stoke City",
+      "Leicester City"
+    ],
+    "born": 1937,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Peter Shilton",
+    "nation": "ENG",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Nottingham Forest",
+      "Southampton",
+      "Derby County",
+      "Leicester City",
+      "Stoke City"
+    ],
+    "born": 1949,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Stanley Matthews",
+    "nation": "ENG",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Stoke City",
+      "Blackpool"
+    ],
+    "born": 1915,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "stamina"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Kevin Keegan",
+    "nation": "ENG",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Newcastle United",
+      "Southampton",
+      "Hamburg",
+      "Liverpool",
+      "Scunthorpe United"
+    ],
+    "born": 1951,
+    "active": false,
+    "styles": [
+      "tenacious",
+      "goalscorer",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "John Terry",
+    "nation": "ENG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Aston Villa",
+      "Chelsea"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Rio Ferdinand",
+    "nation": "ENG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Queens Park Rangers",
+      "Manchester United",
+      "Leeds United",
+      "West Ham United"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "reader",
+      "passer",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ashley Cole",
+    "nation": "ENG",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Derby County",
+      "LA Galaxy",
+      "Roma",
+      "Chelsea",
+      "Arsenal"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "tackler",
+      "attackingfullback",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Gary Neville",
+    "nation": "ENG",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "Manchester United"
+    ],
+    "born": 1975,
+    "active": false,
+    "styles": [
+      "tenacious",
+      "leader",
+      "stamina"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Kyle Walker",
+    "nation": "ENG",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "Burnley",
+      "AC Milan",
+      "Manchester City",
+      "Tottenham Hotspur",
+      "Sheffield United"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "speed",
+      "stamina",
+      "tackler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Trent Alexander-Arnold",
+    "nation": "ENG",
+    "positions": [
+      "RB",
+      "CM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Liverpool"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "passer",
+      "freekick",
+      "attackingfullback",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "John Stones",
+    "nation": "ENG",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Manchester City",
+      "Everton",
+      "Barnsley"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "passer",
+      "reader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Declan Rice",
+    "nation": "ENG",
+    "positions": [
+      "DM",
+      "CM"
+    ],
+    "clubs": [
+      "Arsenal",
+      "West Ham United"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "anchor",
+      "tackler",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Bukayo Saka",
+    "nation": "ENG",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Arsenal"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Phil Foden",
+    "nation": "ENG",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "Manchester City"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Cole Palmer",
+    "nation": "ENG",
+    "positions": [
+      "AM",
+      "RW"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Manchester City"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "flair",
+      "goalscorer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Marcus Rashford",
+    "nation": "ENG",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Barcelona",
+      "Aston Villa"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Raheem Sterling",
+    "nation": "ENG",
+    "positions": [
+      "LW",
+      "RW"
+    ],
+    "clubs": [
+      "Feyenoord",
+      "Arsenal",
+      "Chelsea",
+      "Manchester City",
+      "Liverpool"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Jack Grealish",
+    "nation": "ENG",
+    "positions": [
+      "LW",
+      "AM"
+    ],
+    "clubs": [
+      "Everton",
+      "Manchester City",
+      "Aston Villa"
+    ],
+    "born": 1995,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Joe Hart",
+    "nation": "ENG",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Celtic",
+      "Tottenham Hotspur",
+      "Burnley",
+      "West Ham United",
+      "Torino",
+      "Manchester City"
+    ],
+    "born": 1987,
+    "active": false,
+    "styles": [
+      "shotstopper"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Jordan Pickford",
+    "nation": "ENG",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Everton",
+      "Sunderland"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "passer",
+      "penaltysaver"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Manuel Neuer",
+    "nation": "GER",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Schalke 04"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "sweeper",
+      "shotstopper",
+      "leader",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Oliver Kahn",
+    "nation": "GER",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Karlsruher SC"
+    ],
+    "born": 1969,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "leader",
+      "reflexes"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Sepp Maier",
+    "nation": "GER",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Bayern Munich"
+    ],
+    "born": 1944,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Marc-André ter Stegen",
+    "nation": "GER",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Borussia Mönchengladbach"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "sweeper",
+      "passer",
+      "reflexes"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Franz Beckenbauer",
+    "nation": "GER",
+    "positions": [
+      "CB",
+      "DM"
+    ],
+    "clubs": [
+      "New York Cosmos",
+      "Hamburg",
+      "Bayern Munich"
+    ],
+    "born": 1945,
+    "active": false,
+    "styles": [
+      "reader",
+      "leader",
+      "passer",
+      "playmaker"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Philipp Lahm",
+    "nation": "GER",
+    "positions": [
+      "RB",
+      "LB",
+      "DM"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "VfB Stuttgart"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "reader",
+      "passer",
+      "leader"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Mats Hummels",
+    "nation": "GER",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Roma",
+      "Borussia Dortmund",
+      "Bayern Munich"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "passer",
+      "aerial",
+      "reader"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Jérôme Boateng",
+    "nation": "GER",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "LASK",
+      "Salernitana",
+      "Lyon",
+      "Bayern Munich",
+      "Manchester City",
+      "Hamburg"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "power",
+      "passer",
+      "tackler"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Antonio Rüdiger",
+    "nation": "GER",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Chelsea",
+      "Roma",
+      "VfB Stuttgart"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "aerial",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Joshua Kimmich",
+    "nation": "GER",
+    "positions": [
+      "DM",
+      "RB"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "RB Leipzig",
+      "VfB Stuttgart"
+    ],
+    "born": 1995,
+    "active": true,
+    "styles": [
+      "passer",
+      "leader",
+      "tenacious"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Bastian Schweinsteiger",
+    "nation": "GER",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Chicago Fire",
+      "Manchester United",
+      "Bayern Munich"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "leader",
+      "passer"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Michael Ballack",
+    "nation": "GER",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Bayer Leverkusen",
+      "Chelsea",
+      "Bayern Munich",
+      "Kaiserslautern"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "aerial",
+      "longshot",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Lothar Matthäus",
+    "nation": "GER",
+    "positions": [
+      "CM",
+      "CB"
+    ],
+    "clubs": [
+      "New York Red Bulls",
+      "Bayern Munich",
+      "Inter Milan",
+      "Borussia Mönchengladbach"
+    ],
+    "born": 1961,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "leader",
+      "longshot"
+    ],
+    "honours": [
+      "W",
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Toni Kroos",
+    "nation": "GER",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Bayern Munich",
+      "Bayer Leverkusen"
+    ],
+    "born": 1990,
+    "active": false,
+    "styles": [
+      "passer",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Mesut Özil",
+    "nation": "GER",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Başakşehir",
+      "Fenerbahçe",
+      "Arsenal",
+      "Real Madrid",
+      "Werder Bremen",
+      "Schalke 04"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "flair"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "İlkay Gündoğan",
+    "nation": "GER",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Manchester City",
+      "Barcelona",
+      "Borussia Dortmund"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "passer",
+      "playmaker",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Florian Wirtz",
+    "nation": "GER",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Bayer Leverkusen"
+    ],
+    "born": 2003,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Jamal Musiala",
+    "nation": "GER",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Bayern Munich"
+    ],
+    "born": 2003,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Thomas Müller",
+    "nation": "GER",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Vancouver Whitecaps",
+      "Bayern Munich"
+    ],
+    "born": 1989,
+    "active": true,
+    "styles": [
+      "poacher",
+      "playmaker",
+      "tenacious",
+      "reader"
+    ],
+    "honours": [
+      "W",
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Miroslav Klose",
+    "nation": "GER",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Lazio",
+      "Bayern Munich",
+      "Werder Bremen",
+      "Kaiserslautern"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "aerial",
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Gerd Müller",
+    "nation": "GER",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Bayern Munich"
+    ],
+    "born": 1945,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "W",
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Jürgen Klinsmann",
+    "nation": "GER",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Tottenham Hotspur",
+      "Bayern Munich",
+      "Monaco",
+      "Inter Milan",
+      "VfB Stuttgart"
+    ],
+    "born": 1964,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "aerial",
+      "speed"
+    ],
+    "honours": [
+      "W",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Karl-Heinz Rummenigge",
+    "nation": "GER",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Servette",
+      "Inter Milan",
+      "Bayern Munich"
+    ],
+    "born": 1955,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "speed",
+      "dribbler"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Marco Reus",
+    "nation": "GER",
+    "positions": [
+      "AM",
+      "LW"
+    ],
+    "clubs": [
+      "LA Galaxy",
+      "Borussia Dortmund",
+      "Borussia Mönchengladbach"
+    ],
+    "born": 1989,
+    "active": true,
+    "styles": [
+      "speed",
+      "playmaker",
+      "freekick"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Mario Götze",
+    "nation": "GER",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Eintracht Frankfurt",
+      "PSV Eindhoven",
+      "Borussia Dortmund",
+      "Bayern Munich"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker"
+    ],
+    "honours": [
+      "W"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Leroy Sané",
+    "nation": "GER",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Bayern Munich",
+      "Manchester City",
+      "Schalke 04"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Kai Havertz",
+    "nation": "GER",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Chelsea",
+      "Bayer Leverkusen"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "aerial",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Johan Cruyff",
+    "nation": "NED",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Feyenoord",
+      "Barcelona",
+      "Ajax"
+    ],
+    "born": 1947,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "flair",
+      "dribbler",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Marco van Basten",
+    "nation": "NED",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Ajax"
+    ],
+    "born": 1964,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "aerial",
+      "flair"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ruud Gullit",
+    "nation": "NED",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Sampdoria",
+      "AC Milan",
+      "PSV Eindhoven",
+      "Feyenoord"
+    ],
+    "born": 1962,
+    "active": false,
+    "styles": [
+      "power",
+      "playmaker",
+      "aerial",
+      "leader"
+    ],
+    "honours": [
+      "C",
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Frank Rijkaard",
+    "nation": "NED",
+    "positions": [
+      "DM",
+      "CB"
+    ],
+    "clubs": [
+      "Ajax",
+      "AC Milan",
+      "Real Zaragoza"
+    ],
+    "born": 1962,
+    "active": false,
+    "styles": [
+      "anchor",
+      "tackler",
+      "power"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Dennis Bergkamp",
+    "nation": "NED",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Inter Milan",
+      "Ajax"
+    ],
+    "born": 1969,
+    "active": false,
+    "styles": [
+      "flair",
+      "playmaker",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Patrick Kluivert",
+    "nation": "NED",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Lille",
+      "PSV Eindhoven",
+      "Valencia",
+      "Newcastle United",
+      "Barcelona",
+      "AC Milan",
+      "Ajax"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ruud van Nistelrooy",
+    "nation": "NED",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Málaga",
+      "Hamburg",
+      "Real Madrid",
+      "Manchester United",
+      "PSV Eindhoven"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Arjen Robben",
+    "nation": "NED",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Groningen",
+      "Bayern Munich",
+      "Real Madrid",
+      "Chelsea",
+      "PSV Eindhoven"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "speed",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Robin van Persie",
+    "nation": "NED",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Feyenoord",
+      "Fenerbahçe",
+      "Manchester United",
+      "Arsenal"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "flair",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Wesley Sneijder",
+    "nation": "NED",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Al Gharafa",
+      "Nice",
+      "Galatasaray",
+      "Inter Milan",
+      "Real Madrid",
+      "Ajax"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "longshot",
+      "freekick"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Clarence Seedorf",
+    "nation": "NED",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Botafogo",
+      "AC Milan",
+      "Inter Milan",
+      "Real Madrid",
+      "Sampdoria",
+      "Ajax"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "boxtobox",
+      "power",
+      "passer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Edgar Davids",
+    "nation": "NED",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Tottenham Hotspur",
+      "Barcelona",
+      "Inter Milan",
+      "Juventus",
+      "AC Milan",
+      "Ajax"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "tenacious",
+      "tackler",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Edwin van der Sar",
+    "nation": "NED",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Fulham",
+      "Juventus",
+      "Ajax"
+    ],
+    "born": 1970,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "passer",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Virgil van Dijk",
+    "nation": "NED",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Southampton",
+      "Celtic",
+      "Groningen"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "leader",
+      "aerial",
+      "reader",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Jaap Stam",
+    "nation": "NED",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Ajax",
+      "AC Milan",
+      "Lazio",
+      "Manchester United",
+      "PSV Eindhoven"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "power",
+      "tackler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Frenkie de Jong",
+    "nation": "NED",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Ajax"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "passer",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Matthijs de Ligt",
+    "nation": "NED",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Bayern Munich",
+      "Juventus",
+      "Ajax"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "power",
+      "leader",
+      "aerial"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Memphis Depay",
+    "nation": "NED",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "Corinthians",
+      "Atlético Madrid",
+      "Barcelona",
+      "Lyon",
+      "Manchester United",
+      "PSV Eindhoven"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "flair",
+      "freekick",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Cody Gakpo",
+    "nation": "NED",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Liverpool",
+      "PSV Eindhoven"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Eusébio",
+    "nation": "POR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Benfica"
+    ],
+    "born": 1942,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "speed",
+      "power",
+      "longshot"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Luís Figo",
+    "nation": "POR",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Real Madrid",
+      "Barcelona",
+      "Sporting CP"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "flair"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Rui Costa",
+    "nation": "POR",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Benfica",
+      "AC Milan",
+      "Fiorentina"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Deco",
+    "nation": "POR",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Fluminense",
+      "Chelsea",
+      "Barcelona",
+      "Porto"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "tenacious"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Pepe",
+    "nation": "POR",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Porto",
+      "Beşiktaş",
+      "Real Madrid"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "aerial"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Rúben Dias",
+    "nation": "POR",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Benfica"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "leader",
+      "tackler",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "João Cancelo",
+    "nation": "POR",
+    "positions": [
+      "RB",
+      "LB"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Al Hilal",
+      "Bayern Munich",
+      "Manchester City",
+      "Juventus",
+      "Inter Milan",
+      "Valencia",
+      "Benfica"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "attackingfullback",
+      "dribbler",
+      "passer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Nuno Mendes",
+    "nation": "POR",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Sporting CP"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "speed",
+      "attackingfullback",
+      "tackler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Bruno Fernandes",
+    "nation": "POR",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Sporting CP",
+      "Sampdoria",
+      "Udinese"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "longshot",
+      "freekick",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Bernardo Silva",
+    "nation": "POR",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Manchester City",
+      "Monaco",
+      "Benfica"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "playmaker",
+      "stamina"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Vitinha",
+    "nation": "POR",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Porto",
+      "Wolverhampton Wanderers"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "passer",
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Rafael Leão",
+    "nation": "POR",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Lille",
+      "Sporting CP"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "João Félix",
+    "nation": "POR",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Al Nassr",
+      "Chelsea",
+      "AC Milan",
+      "Barcelona",
+      "Atlético Madrid",
+      "Benfica"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "flair",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Nani",
+    "nation": "POR",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Valencia",
+      "Lazio",
+      "Fenerbahçe",
+      "Manchester United",
+      "Sporting CP"
+    ],
+    "born": 1986,
+    "active": false,
+    "styles": [
+      "flair",
+      "dribbler",
+      "speed"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ricardo Quaresma",
+    "nation": "POR",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Beşiktaş",
+      "Porto",
+      "Inter Milan",
+      "Chelsea",
+      "Barcelona",
+      "Sporting CP"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "flair",
+      "dribbler"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Zlatan Ibrahimović",
+    "nation": "SWE",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "AC Milan",
+      "LA Galaxy",
+      "Manchester United",
+      "Paris Saint-Germain",
+      "Barcelona",
+      "Inter Milan",
+      "Juventus",
+      "Ajax",
+      "Malmö"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "power",
+      "flair",
+      "goalscorer",
+      "aerial",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 1
+  },
+  {
+    "name": "Henrik Larsson",
+    "nation": "SWE",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Barcelona",
+      "Celtic",
+      "Feyenoord"
+    ],
+    "born": 1971,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Alexander Isak",
+    "nation": "SWE",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Newcastle United",
+      "Real Sociedad",
+      "Borussia Dortmund"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Viktor Gyökeres",
+    "nation": "SWE",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Sporting CP",
+      "Coventry City",
+      "Brighton"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "power",
+      "goalscorer",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Martin Ødegaard",
+    "nation": "NOR",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Real Sociedad",
+      "Real Madrid"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Ole Gunnar Solskjær",
+    "nation": "NOR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Manchester United",
+      "Molde"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Eden Hazard",
+    "nation": "BEL",
+    "positions": [
+      "LW",
+      "AM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Chelsea",
+      "Lille"
+    ],
+    "born": 1991,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Thibaut Courtois",
+    "nation": "BEL",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Chelsea",
+      "Atlético Madrid",
+      "Genk"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Romelu Lukaku",
+    "nation": "BEL",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Napoli",
+      "Roma",
+      "Inter Milan",
+      "Chelsea",
+      "Manchester United",
+      "Everton",
+      "West Bromwich Albion",
+      "Anderlecht"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "power",
+      "goalscorer",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Vincent Kompany",
+    "nation": "BEL",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Anderlecht",
+      "Manchester City",
+      "Hamburg"
+    ],
+    "born": 1986,
+    "active": false,
+    "styles": [
+      "leader",
+      "tackler",
+      "aerial",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Jérémy Doku",
+    "nation": "BEL",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Rennes",
+      "Anderlecht"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Ryan Giggs",
+    "nation": "WAL",
+    "positions": [
+      "LW",
+      "CM"
+    ],
+    "clubs": [
+      "Manchester United"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "speed",
+      "stamina",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Gareth Bale",
+    "nation": "WAL",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Los Angeles FC",
+      "Tottenham Hotspur",
+      "Real Madrid",
+      "Southampton"
+    ],
+    "born": 1989,
+    "active": false,
+    "styles": [
+      "speed",
+      "power",
+      "longshot",
+      "freekick"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Ian Rush",
+    "nation": "WAL",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Wrexham",
+      "Newcastle United",
+      "Leeds United",
+      "Juventus",
+      "Liverpool",
+      "Chester City"
+    ],
+    "born": 1961,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Kenny Dalglish",
+    "nation": "SCO",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Liverpool",
+      "Celtic"
+    ],
+    "born": 1951,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "goalscorer",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Denis Law",
+    "nation": "SCO",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Manchester United",
+      "Torino",
+      "Huddersfield Town"
+    ],
+    "born": 1940,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "flair",
+      "aerial"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Andy Robertson",
+    "nation": "SCO",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Tottenham Hotspur",
+      "Liverpool",
+      "Hull City",
+      "Dundee United"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "stamina",
+      "attackingfullback",
+      "tenacious",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "George Best",
+    "nation": "NIR",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "Fulham",
+      "Hibernian",
+      "Manchester United"
+    ],
+    "born": 1946,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "flair",
+      "speed"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Roy Keane",
+    "nation": "IRL",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Celtic",
+      "Manchester United",
+      "Nottingham Forest"
+    ],
+    "born": 1971,
+    "active": false,
+    "styles": [
+      "tenacious",
+      "leader",
+      "tackler",
+      "boxtobox"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Robbie Keane",
+    "nation": "IRL",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "LA Galaxy",
+      "Tottenham Hotspur",
+      "Liverpool",
+      "Leeds United",
+      "Inter Milan",
+      "Coventry City"
+    ],
+    "born": 1980,
+    "active": false,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Peter Schmeichel",
+    "nation": "DEN",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Manchester City",
+      "Aston Villa",
+      "Sporting CP",
+      "Manchester United",
+      "Brøndby"
+    ],
+    "born": 1963,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "leader",
+      "reflexes"
+    ],
+    "honours": [
+      "C",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Michael Laudrup",
+    "nation": "DEN",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Ajax",
+      "Vissel Kobe",
+      "Real Madrid",
+      "Barcelona",
+      "Juventus",
+      "Lazio"
+    ],
+    "born": 1964,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Christian Eriksen",
+    "nation": "DEN",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Wolfsburg",
+      "Manchester United",
+      "Brentford",
+      "Inter Milan",
+      "Tottenham Hotspur",
+      "Ajax"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "passer",
+      "freekick"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Lev Yashin",
+    "nation": "URS",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Dynamo Moscow"
+    ],
+    "born": 1929,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes",
+      "leader"
+    ],
+    "honours": [
+      "B",
+      "E"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Andriy Shevchenko",
+    "nation": "UKR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Dynamo Kyiv",
+      "Chelsea",
+      "AC Milan"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "speed",
+      "aerial"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Pavel Nedvěd",
+    "nation": "CZE",
+    "positions": [
+      "CM",
+      "LW"
+    ],
+    "clubs": [
+      "Juventus",
+      "Lazio",
+      "Sparta Prague"
+    ],
+    "born": 1972,
+    "active": false,
+    "styles": [
+      "stamina",
+      "longshot",
+      "playmaker"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Petr Čech",
+    "nation": "CZE",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Arsenal",
+      "Chelsea",
+      "Rennes"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Ferenc Puskás",
+    "nation": "HUN",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Budapest Honvéd"
+    ],
+    "born": 1927,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "longshot",
+      "playmaker"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Davor Šuker",
+    "nation": "CRO",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "West Ham United",
+      "Arsenal",
+      "Real Madrid",
+      "Sevilla",
+      "Dinamo Zagreb"
+    ],
+    "born": 1968,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "poacher"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ivan Rakitić",
+    "nation": "CRO",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Hajduk Split",
+      "Sevilla",
+      "Barcelona",
+      "Schalke 04",
+      "Basel"
+    ],
+    "born": 1988,
+    "active": false,
+    "styles": [
+      "passer",
+      "longshot",
+      "boxtobox"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Mario Mandžukić",
+    "nation": "CRO",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Juventus",
+      "Atlético Madrid",
+      "Bayern Munich",
+      "Wolfsburg",
+      "Dinamo Zagreb"
+    ],
+    "born": 1986,
+    "active": false,
+    "styles": [
+      "aerial",
+      "tenacious",
+      "goalscorer"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Joško Gvardiol",
+    "nation": "CRO",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "clubs": [
+      "Manchester City",
+      "RB Leipzig",
+      "Dinamo Zagreb"
+    ],
+    "born": 2002,
+    "active": true,
+    "styles": [
+      "power",
+      "passer",
+      "tackler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Nemanja Vidić",
+    "nation": "SRB",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Manchester United",
+      "Spartak Moscow",
+      "Red Star Belgrade"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "tackler",
+      "tenacious",
+      "aerial",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Hristo Stoichkov",
+    "nation": "BUL",
+    "positions": [
+      "ST",
+      "LW"
+    ],
+    "clubs": [
+      "DC United",
+      "Parma",
+      "Barcelona",
+      "CSKA Sofia"
+    ],
+    "born": 1966,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "freekick",
+      "tenacious"
+    ],
+    "honours": [
+      "C",
+      "B"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Gheorghe Hagi",
+    "nation": "ROU",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Barcelona",
+      "Brescia",
+      "Real Madrid",
+      "Steaua București"
+    ],
+    "born": 1965,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "flair",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Edin Džeko",
+    "nation": "BIH",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Schalke 04",
+      "Fiorentina",
+      "Fenerbahçe",
+      "Inter Milan",
+      "Roma",
+      "Manchester City",
+      "Wolfsburg"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "aerial",
+      "power",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Jan Oblak",
+    "nation": "SVN",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Benfica"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Khvicha Kvaratskhelia",
+    "nation": "GEO",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Napoli",
+      "Rubin Kazan"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Piotr Zieliński",
+    "nation": "POL",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "Napoli",
+      "Udinese",
+      "Empoli"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "passer",
+      "playmaker"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Wojciech Szczęsny",
+    "nation": "POL",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Barcelona",
+      "Juventus",
+      "Roma",
+      "Arsenal"
+    ],
+    "born": 1990,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "penaltysaver"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "David Alaba",
+    "nation": "AUT",
+    "positions": [
+      "CB",
+      "LB"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Bayern Munich",
+      "Hoffenheim"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "passer",
+      "freekick",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Granit Xhaka",
+    "nation": "SUI",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Sunderland",
+      "Bayer Leverkusen",
+      "Arsenal",
+      "Borussia Mönchengladbach",
+      "Basel"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "passer",
+      "longshot",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Hakan Çalhanoğlu",
+    "nation": "TUR",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Inter Milan",
+      "AC Milan",
+      "Bayer Leverkusen",
+      "Hamburg"
+    ],
+    "born": 1994,
+    "active": true,
+    "styles": [
+      "freekick",
+      "passer",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Arda Güler",
+    "nation": "TUR",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Fenerbahçe"
+    ],
+    "born": 2005,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "flair",
+      "longshot"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Luis Suárez",
+    "nation": "URU",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Inter Miami",
+      "Grêmio",
+      "Atlético Madrid",
+      "Barcelona",
+      "Liverpool",
+      "Ajax",
+      "Nacional"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "tenacious",
+      "poacher",
+      "playmaker"
+    ],
+    "honours": [
+      "C",
+      "A"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Edinson Cavani",
+    "nation": "URU",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Boca Juniors",
+      "Valencia",
+      "Manchester United",
+      "Paris Saint-Germain",
+      "Napoli",
+      "Palermo"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "goalscorer",
+      "tenacious",
+      "aerial",
+      "poacher"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Diego Forlán",
+    "nation": "URU",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Peñarol",
+      "Inter Milan",
+      "Atlético Madrid",
+      "Villarreal",
+      "Manchester United",
+      "Independiente"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "longshot",
+      "goalscorer",
+      "freekick"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Federico Valverde",
+    "nation": "URU",
+    "positions": [
+      "CM",
+      "RW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "Deportivo La Coruña",
+      "Peñarol"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "stamina",
+      "longshot",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Darwin Núñez",
+    "nation": "URU",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Al Hilal",
+      "Liverpool",
+      "Benfica"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "speed",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Diego Godín",
+    "nation": "URU",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Vélez Sarsfield",
+      "Cagliari",
+      "Inter Milan",
+      "Atlético Madrid",
+      "Villarreal"
+    ],
+    "born": 1986,
+    "active": false,
+    "styles": [
+      "leader",
+      "aerial",
+      "tackler"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Enzo Francescoli",
+    "nation": "URU",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "River Plate",
+      "Torino",
+      "Cagliari",
+      "Marseille"
+    ],
+    "born": 1961,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "flair"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "James Rodríguez",
+    "nation": "COL",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Minnesota United",
+      "León",
+      "Rayo Vallecano",
+      "São Paulo",
+      "Everton",
+      "Bayern Munich",
+      "Real Madrid",
+      "Monaco",
+      "Porto"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "freekick",
+      "longshot"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Radamel Falcao",
+    "nation": "COL",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Millonarios",
+      "Rayo Vallecano",
+      "Galatasaray",
+      "Chelsea",
+      "Manchester United",
+      "Monaco",
+      "Atlético Madrid",
+      "Porto",
+      "River Plate"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "poacher",
+      "aerial",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Luis Díaz",
+    "nation": "COL",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Liverpool",
+      "Porto"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "tenacious"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Carlos Valderrama",
+    "nation": "COL",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Colorado Rapids",
+      "Montpellier",
+      "Real Valladolid"
+    ],
+    "born": 1961,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer",
+      "flair"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Alexis Sánchez",
+    "nation": "CHI",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Sevilla",
+      "Udinese",
+      "Inter Milan",
+      "Marseille",
+      "Manchester United",
+      "Arsenal",
+      "Barcelona",
+      "River Plate"
+    ],
+    "born": 1988,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "tenacious",
+      "goalscorer"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Arturo Vidal",
+    "nation": "CHI",
+    "positions": [
+      "CM"
+    ],
+    "clubs": [
+      "Colo-Colo",
+      "Flamengo",
+      "Inter Milan",
+      "Barcelona",
+      "Bayern Munich",
+      "Juventus",
+      "Bayer Leverkusen"
+    ],
+    "born": 1987,
+    "active": true,
+    "styles": [
+      "boxtobox",
+      "tackler",
+      "tenacious"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Claudio Bravo",
+    "nation": "CHI",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Real Betis",
+      "Manchester City",
+      "Barcelona",
+      "Real Sociedad",
+      "Colo-Colo"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "passer",
+      "penaltysaver"
+    ],
+    "honours": [
+      "A"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Moisés Caicedo",
+    "nation": "ECU",
+    "positions": [
+      "DM"
+    ],
+    "clubs": [
+      "Chelsea",
+      "Brighton"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "tackler",
+      "anchor",
+      "stamina"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Keylor Navas",
+    "nation": "CRC",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Pumas",
+      "Newell's Old Boys",
+      "Nottingham Forest",
+      "Paris Saint-Germain",
+      "Real Madrid",
+      "Levante"
+    ],
+    "born": 1986,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Hugo Sánchez",
+    "nation": "MEX",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Rayo Vallecano",
+      "América",
+      "Real Madrid",
+      "Atlético Madrid",
+      "Pumas"
+    ],
+    "born": 1958,
+    "active": false,
+    "styles": [
+      "poacher",
+      "flair",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Javier Hernández",
+    "nation": "MEX",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Guadalajara",
+      "LA Galaxy",
+      "Sevilla",
+      "West Ham United",
+      "Bayer Leverkusen",
+      "Real Madrid",
+      "Manchester United"
+    ],
+    "born": 1988,
+    "active": true,
+    "styles": [
+      "poacher",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Rafael Márquez",
+    "nation": "MEX",
+    "positions": [
+      "CB",
+      "DM"
+    ],
+    "clubs": [
+      "Atlas",
+      "Hellas Verona",
+      "New York Red Bulls",
+      "Barcelona",
+      "Monaco"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "passer",
+      "leader",
+      "reader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Christian Pulisic",
+    "nation": "USA",
+    "positions": [
+      "RW",
+      "LW"
+    ],
+    "clubs": [
+      "AC Milan",
+      "Chelsea",
+      "Borussia Dortmund"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "speed"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Landon Donovan",
+    "nation": "USA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "LA Galaxy",
+      "Everton",
+      "Bayer Leverkusen",
+      "San Jose Earthquakes"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "speed",
+      "leader",
+      "playmaker"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Tim Howard",
+    "nation": "USA",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Colorado Rapids",
+      "Everton",
+      "Manchester United"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "shotstopper",
+      "reflexes"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Alphonso Davies",
+    "nation": "CAN",
+    "positions": [
+      "LB"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Vancouver Whitecaps"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "speed",
+      "attackingfullback",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Jonathan David",
+    "nation": "CAN",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Juventus",
+      "Lille",
+      "Gent"
+    ],
+    "born": 2000,
+    "active": true,
+    "styles": [
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Didier Drogba",
+    "nation": "CIV",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Phoenix Rising",
+      "Montreal Impact",
+      "Galatasaray",
+      "Shanghai Shenhua",
+      "Chelsea",
+      "Marseille",
+      "Guingamp"
+    ],
+    "born": 1978,
+    "active": false,
+    "styles": [
+      "power",
+      "aerial",
+      "goalscorer",
+      "leader"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Yaya Touré",
+    "nation": "CIV",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Olympiacos",
+      "Manchester City",
+      "Barcelona",
+      "Monaco"
+    ],
+    "born": 1983,
+    "active": false,
+    "styles": [
+      "power",
+      "boxtobox",
+      "longshot"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Kolo Touré",
+    "nation": "CIV",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Celtic",
+      "Liverpool",
+      "Manchester City",
+      "Arsenal"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "tackler",
+      "speed"
+    ],
+    "honours": [
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Samuel Eto'o",
+    "nation": "CMR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Qatar SC",
+      "Everton",
+      "Chelsea",
+      "Anzhi",
+      "Inter Milan",
+      "Barcelona",
+      "Mallorca",
+      "Real Madrid"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "poacher"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Roger Milla",
+    "nation": "CMR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Saint-Étienne",
+      "Montpellier",
+      "Bastia"
+    ],
+    "born": 1952,
+    "active": false,
+    "styles": [
+      "flair",
+      "goalscorer"
+    ],
+    "honours": [
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "André Onana",
+    "nation": "CMR",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Trabzonspor",
+      "Manchester United",
+      "Inter Milan",
+      "Ajax"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "sweeper",
+      "passer",
+      "reflexes"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "George Weah",
+    "nation": "LBR",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Marseille",
+      "Manchester City",
+      "Chelsea",
+      "AC Milan",
+      "Paris Saint-Germain",
+      "Monaco"
+    ],
+    "born": 1966,
+    "active": false,
+    "styles": [
+      "speed",
+      "power",
+      "dribbler",
+      "goalscorer"
+    ],
+    "honours": [
+      "B"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Sadio Mané",
+    "nation": "SEN",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Al Nassr",
+      "Bayern Munich",
+      "Liverpool",
+      "Southampton",
+      "Red Bull Salzburg",
+      "Metz"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "speed",
+      "dribbler",
+      "goalscorer",
+      "tenacious"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 1
+  },
+  {
+    "name": "Kalidou Koulibaly",
+    "nation": "SEN",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Al Hilal",
+      "Chelsea",
+      "Napoli",
+      "Genk"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "power",
+      "tackler",
+      "leader"
+    ],
+    "honours": [
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Édouard Mendy",
+    "nation": "SEN",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Al Ahli",
+      "Chelsea",
+      "Rennes"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "shotstopper"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Nicolas Jackson",
+    "nation": "SEN",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Aston Villa",
+      "Bayern Munich",
+      "Chelsea",
+      "Villarreal"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "speed",
+      "tenacious"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Achraf Hakimi",
+    "nation": "MAR",
+    "positions": [
+      "RB"
+    ],
+    "clubs": [
+      "Paris Saint-Germain",
+      "Inter Milan",
+      "Borussia Dortmund",
+      "Real Madrid"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "speed",
+      "attackingfullback",
+      "freekick"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Yassine Bounou",
+    "nation": "MAR",
+    "positions": [
+      "GK"
+    ],
+    "clubs": [
+      "Al Hilal",
+      "Sevilla",
+      "Girona"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "shotstopper",
+      "penaltysaver"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Hakim Ziyech",
+    "nation": "MAR",
+    "positions": [
+      "RW",
+      "AM"
+    ],
+    "clubs": [
+      "Wydad Casablanca",
+      "Galatasaray",
+      "Chelsea",
+      "Ajax"
+    ],
+    "born": 1993,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "longshot",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Brahim Díaz",
+    "nation": "MAR",
+    "positions": [
+      "AM",
+      "RW"
+    ],
+    "clubs": [
+      "Real Madrid",
+      "AC Milan",
+      "Manchester City"
+    ],
+    "born": 1999,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Riyad Mahrez",
+    "nation": "ALG",
+    "positions": [
+      "RW"
+    ],
+    "clubs": [
+      "Al Ahli",
+      "Manchester City",
+      "Leicester City",
+      "Le Havre"
+    ],
+    "born": 1991,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair",
+      "freekick"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 2
+  },
+  {
+    "name": "Victor Osimhen",
+    "nation": "NGA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Galatasaray",
+      "Napoli",
+      "Lille",
+      "Wolfsburg"
+    ],
+    "born": 1998,
+    "active": true,
+    "styles": [
+      "power",
+      "speed",
+      "aerial",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 2
+  },
+  {
+    "name": "Jay-Jay Okocha",
+    "nation": "NGA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Hull City",
+      "Bolton Wanderers",
+      "Paris Saint-Germain",
+      "Fenerbahçe",
+      "Eintracht Frankfurt"
+    ],
+    "born": 1973,
+    "active": false,
+    "styles": [
+      "flair",
+      "dribbler",
+      "freekick"
+    ],
+    "honours": [
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Nwankwo Kanu",
+    "nation": "NGA",
+    "positions": [
+      "ST",
+      "AM"
+    ],
+    "clubs": [
+      "Portsmouth",
+      "West Bromwich Albion",
+      "Arsenal",
+      "Inter Milan",
+      "Ajax"
+    ],
+    "born": 1976,
+    "active": false,
+    "styles": [
+      "flair",
+      "aerial"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Ademola Lookman",
+    "nation": "NGA",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Atalanta",
+      "Leicester City",
+      "RB Leipzig",
+      "Everton",
+      "Charlton Athletic"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "speed",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Michael Essien",
+    "nation": "GHA",
+    "positions": [
+      "CM",
+      "DM"
+    ],
+    "clubs": [
+      "Persib Bandung",
+      "AC Milan",
+      "Real Madrid",
+      "Chelsea",
+      "Lyon"
+    ],
+    "born": 1982,
+    "active": false,
+    "styles": [
+      "power",
+      "boxtobox",
+      "tackler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Asamoah Gyan",
+    "nation": "GHA",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Sunderland",
+      "Al Ain",
+      "Rennes",
+      "Udinese"
+    ],
+    "born": 1985,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Abedi Pele",
+    "nation": "GHA",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Marseille",
+      "Torino",
+      "Lyon",
+      "Lille"
+    ],
+    "born": 1964,
+    "active": false,
+    "styles": [
+      "dribbler",
+      "playmaker"
+    ],
+    "honours": [
+      "C",
+      "F"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Pierre-Emerick Aubameyang",
+    "nation": "GAB",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Marseille",
+      "Al Qadsiah",
+      "Chelsea",
+      "Barcelona",
+      "Arsenal",
+      "Borussia Dortmund",
+      "Saint-Étienne"
+    ],
+    "born": 1989,
+    "active": true,
+    "styles": [
+      "speed",
+      "poacher",
+      "goalscorer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Emmanuel Adebayor",
+    "nation": "TOG",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Crystal Palace",
+      "Tottenham Hotspur",
+      "Real Madrid",
+      "Manchester City",
+      "Arsenal",
+      "Monaco"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "aerial",
+      "power"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Son Heung-min",
+    "nation": "KOR",
+    "positions": [
+      "LW",
+      "ST"
+    ],
+    "clubs": [
+      "Los Angeles FC",
+      "Tottenham Hotspur",
+      "Bayer Leverkusen",
+      "Hamburg"
+    ],
+    "born": 1992,
+    "active": true,
+    "styles": [
+      "speed",
+      "goalscorer",
+      "longshot",
+      "leader"
+    ],
+    "honours": [],
+    "fame": 1
+  },
+  {
+    "name": "Park Ji-sung",
+    "nation": "KOR",
+    "positions": [
+      "CM",
+      "LW"
+    ],
+    "clubs": [
+      "PSV Eindhoven",
+      "Queens Park Rangers",
+      "Manchester United"
+    ],
+    "born": 1981,
+    "active": false,
+    "styles": [
+      "stamina",
+      "tenacious"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Kim Min-jae",
+    "nation": "KOR",
+    "positions": [
+      "CB"
+    ],
+    "clubs": [
+      "Bayern Munich",
+      "Napoli",
+      "Fenerbahçe"
+    ],
+    "born": 1996,
+    "active": true,
+    "styles": [
+      "power",
+      "tackler",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Lee Kang-in",
+    "nation": "KOR",
+    "positions": [
+      "AM",
+      "RW"
+    ],
+    "clubs": [
+      "Atlético Madrid",
+      "Paris Saint-Germain",
+      "Mallorca",
+      "Valencia"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [
+      "C"
+    ],
+    "fame": 3
+  },
+  {
+    "name": "Hidetoshi Nakata",
+    "nation": "JPN",
+    "positions": [
+      "AM",
+      "CM"
+    ],
+    "clubs": [
+      "Bolton Wanderers",
+      "Fiorentina",
+      "Parma",
+      "Roma",
+      "Perugia"
+    ],
+    "born": 1977,
+    "active": false,
+    "styles": [
+      "playmaker",
+      "passer"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Shinji Kagawa",
+    "nation": "JPN",
+    "positions": [
+      "AM"
+    ],
+    "clubs": [
+      "Cerezo Osaka",
+      "Real Zaragoza",
+      "Manchester United",
+      "Borussia Dortmund"
+    ],
+    "born": 1989,
+    "active": true,
+    "styles": [
+      "playmaker",
+      "dribbler"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Kaoru Mitoma",
+    "nation": "JPN",
+    "positions": [
+      "LW"
+    ],
+    "clubs": [
+      "Brighton",
+      "Union Saint-Gilloise",
+      "Kawasaki Frontale"
+    ],
+    "born": 1997,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "speed"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Takefusa Kubo",
+    "nation": "JPN",
+    "positions": [
+      "RW",
+      "AM"
+    ],
+    "clubs": [
+      "Real Sociedad",
+      "Mallorca",
+      "Real Madrid"
+    ],
+    "born": 2001,
+    "active": true,
+    "styles": [
+      "dribbler",
+      "flair"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Tim Cahill",
+    "nation": "AUS",
+    "positions": [
+      "AM",
+      "ST"
+    ],
+    "clubs": [
+      "Melbourne City",
+      "New York Red Bulls",
+      "Everton",
+      "Millwall"
+    ],
+    "born": 1979,
+    "active": false,
+    "styles": [
+      "aerial",
+      "tenacious"
+    ],
+    "honours": [],
+    "fame": 3
+  },
+  {
+    "name": "Sunil Chhetri",
+    "nation": "IND",
+    "positions": [
+      "ST"
+    ],
+    "clubs": [
+      "Bengaluru FC",
+      "Mumbai City",
+      "Mohun Bagan",
+      "East Bengal",
+      "Sporting CP"
+    ],
+    "born": 1984,
+    "active": false,
+    "styles": [
+      "goalscorer",
+      "leader",
+      "poacher"
+    ],
+    "honours": [],
+    "fame": 2
+  }
+]

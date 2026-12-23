@@ -1,0 +1,890 @@
+[
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Which country hosted and won the first World Cup in 1930?",
+    "answer": "Uruguay",
+    "options": [
+      "Uruguay",
+      "Brazil",
+      "Argentina",
+      "Italy"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who won the 2026 World Cup?",
+    "answer": "Spain",
+    "options": [
+      "Spain",
+      "Argentina",
+      "France",
+      "England"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who scored the winning goal in the 2026 World Cup final?",
+    "answer": "Ferran Torres",
+    "options": [
+      "Ferran Torres",
+      "Lamine Yamal",
+      "Lionel Messi",
+      "Mikel Oyarzabal"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who won the 2022 World Cup?",
+    "answer": "Argentina",
+    "options": [
+      "Argentina",
+      "France",
+      "Croatia",
+      "Brazil"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Which nation has won the most men's World Cups?",
+    "answer": "Brazil",
+    "options": [
+      "Brazil",
+      "Germany",
+      "Italy",
+      "Argentina"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who scored a hat-trick in the 1966 World Cup final?",
+    "answer": "Geoff Hurst",
+    "options": [
+      "Geoff Hurst",
+      "Bobby Charlton",
+      "Gerd Müller",
+      "Martin Peters"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who scored the extra-time winner in the 2014 final?",
+    "answer": "Mario Götze",
+    "options": [
+      "Mario Götze",
+      "Thomas Müller",
+      "Miroslav Klose",
+      "Toni Kroos"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who is the record scorer in a single World Cup, with 13 goals in 1958?",
+    "answer": "Just Fontaine",
+    "options": [
+      "Just Fontaine",
+      "Pelé",
+      "Gerd Müller",
+      "Eusébio"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who scored the winner in the 2010 final?",
+    "answer": "Andrés Iniesta",
+    "options": [
+      "Andrés Iniesta",
+      "David Villa",
+      "Xavi",
+      "Fernando Torres"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Who beat Brazil 7-1 in the 2014 semi-final?",
+    "answer": "Germany",
+    "options": [
+      "Germany",
+      "Netherlands",
+      "Argentina",
+      "France"
+    ]
+  },
+  {
+    "category": "World Cup",
+    "clubTag": "",
+    "question": "Where was the 2018 final played?",
+    "answer": "Moscow",
+    "options": [
+      "Moscow",
+      "Saint Petersburg",
+      "Sochi",
+      "Kazan"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "",
+    "question": "Which club has won the most European Cups / Champions Leagues?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "AC Milan",
+      "Liverpool",
+      "Bayern Munich"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Liverpool",
+    "question": "In which city did Liverpool come from 3-0 down to win the 2005 final?",
+    "answer": "Istanbul",
+    "options": [
+      "Istanbul",
+      "Athens",
+      "Rome",
+      "Moscow"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Chelsea",
+    "question": "Who scored the decisive penalty for Chelsea in the 2012 final?",
+    "answer": "Didier Drogba",
+    "options": [
+      "Didier Drogba",
+      "Frank Lampard",
+      "Juan Mata",
+      "Ashley Cole"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Real Madrid",
+    "question": "Who scored a left-foot volley to win the 2002 final?",
+    "answer": "Zinedine Zidane",
+    "options": [
+      "Zinedine Zidane",
+      "Raúl",
+      "Luís Figo",
+      "Roberto Carlos"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Manchester United",
+    "question": "Who scored Manchester United's stoppage-time winner in the 1999 final?",
+    "answer": "Ole Gunnar Solskjær",
+    "options": [
+      "Ole Gunnar Solskjær",
+      "Teddy Sheringham",
+      "David Beckham",
+      "Ryan Giggs"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Inter Milan",
+    "question": "Who managed Inter to the 2010 Champions League title?",
+    "answer": "José Mourinho",
+    "options": [
+      "José Mourinho",
+      "Carlo Ancelotti",
+      "Rafael Benítez",
+      "Roberto Mancini"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Paris Saint-Germain",
+    "question": "Whom did PSG beat 5-0 in the 2025 final?",
+    "answer": "Inter Milan",
+    "options": [
+      "Inter Milan",
+      "Arsenal",
+      "Barcelona",
+      "Bayern Munich"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Celtic",
+    "question": "Which was the first British club to win the European Cup?",
+    "answer": "Celtic",
+    "options": [
+      "Celtic",
+      "Manchester United",
+      "Liverpool",
+      "Nottingham Forest"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Manchester City",
+    "question": "Who scored the only goal in Manchester City's 2023 final win?",
+    "answer": "Rodri",
+    "options": [
+      "Rodri",
+      "Erling Haaland",
+      "Kevin De Bruyne",
+      "Julián Álvarez"
+    ]
+  },
+  {
+    "category": "Champions League",
+    "clubTag": "Ajax",
+    "question": "Which club won three European Cups in a row from 1971 to 1973?",
+    "answer": "Ajax",
+    "options": [
+      "Ajax",
+      "Bayern Munich",
+      "Benfica",
+      "Feyenoord"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who has won the most men's Ballon d'Or awards?",
+    "answer": "Lionel Messi",
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Michel Platini",
+      "Johan Cruyff"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the first Ballon d'Or in 1956?",
+    "answer": "Stanley Matthews",
+    "options": [
+      "Stanley Matthews",
+      "Alfredo Di Stéfano",
+      "Raymond Kopa",
+      "Ferenc Puskás"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who is the only goalkeeper to win the Ballon d'Or?",
+    "answer": "Lev Yashin",
+    "options": [
+      "Lev Yashin",
+      "Gianluigi Buffon",
+      "Manuel Neuer",
+      "Dino Zoff"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the 2018 Ballon d'Or?",
+    "answer": "Luka Modrić",
+    "options": [
+      "Luka Modrić",
+      "Cristiano Ronaldo",
+      "Antoine Griezmann",
+      "Kylian Mbappé"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the 2024 men's Ballon d'Or?",
+    "answer": "Rodri",
+    "options": [
+      "Rodri",
+      "Vinícius Júnior",
+      "Jude Bellingham",
+      "Lionel Messi"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the 2025 men's Ballon d'Or?",
+    "answer": "Ousmane Dembélé",
+    "options": [
+      "Ousmane Dembélé",
+      "Lamine Yamal",
+      "Vitinha",
+      "Mohamed Salah"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the 2026 men's Ballon d'Or?",
+    "answer": "Harry Kane",
+    "options": [
+      "Harry Kane",
+      "Kylian Mbappé",
+      "Lamine Yamal",
+      "Lionel Messi"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Who won the 2007 Ballon d'Or?",
+    "answer": "Kaká",
+    "options": [
+      "Kaká",
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Ronaldinho"
+    ]
+  },
+  {
+    "category": "Ballon d'Or",
+    "clubTag": "",
+    "question": "Which defender won the 2006 Ballon d'Or?",
+    "answer": "Fabio Cannavaro",
+    "options": [
+      "Fabio Cannavaro",
+      "Paolo Maldini",
+      "Lilian Thuram",
+      "Carles Puyol"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Arsenal",
+    "question": "Which club went unbeaten through the 2003-04 Premier League season?",
+    "answer": "Arsenal",
+    "options": [
+      "Arsenal",
+      "Chelsea",
+      "Manchester United",
+      "Liverpool"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Leicester City",
+    "question": "Which club won the 2015-16 Premier League as huge outsiders?",
+    "answer": "Leicester City",
+    "options": [
+      "Leicester City",
+      "Tottenham Hotspur",
+      "Southampton",
+      "West Ham United"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Barcelona",
+    "question": "What is the name of Barcelona's youth academy?",
+    "answer": "La Masia",
+    "options": [
+      "La Masia",
+      "La Fábrica",
+      "Clairefontaine",
+      "De Toekomst"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Manchester United",
+    "question": "In which year was the Munich air disaster?",
+    "answer": "1958",
+    "options": [
+      "1958",
+      "1949",
+      "1961",
+      "1968"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Borussia Dortmund",
+    "question": "What is Dortmund's famous standing terrace called?",
+    "answer": "The Yellow Wall",
+    "options": [
+      "The Yellow Wall",
+      "The Kop",
+      "The Curva Sud",
+      "The Shed"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Juventus",
+    "question": "Which club is nicknamed 'The Old Lady'?",
+    "answer": "Juventus",
+    "options": [
+      "Juventus",
+      "AC Milan",
+      "Roma",
+      "Torino"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Bayern Munich",
+    "question": "Bayern Munich beat which club in the 2013 Champions League final?",
+    "answer": "Borussia Dortmund",
+    "options": [
+      "Borussia Dortmund",
+      "Atlético Madrid",
+      "Chelsea",
+      "Juventus"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Nottingham Forest",
+    "question": "Which manager led Nottingham Forest to two European Cups?",
+    "answer": "Brian Clough",
+    "options": [
+      "Brian Clough",
+      "Bob Paisley",
+      "Matt Busby",
+      "Don Revie"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "Boca Juniors",
+    "question": "What is Boca Juniors' great rivalry with River Plate called?",
+    "answer": "Superclásico",
+    "options": [
+      "Superclásico",
+      "El Clásico",
+      "Derby della Madonnina",
+      "Old Firm"
+    ]
+  },
+  {
+    "category": "Club history",
+    "clubTag": "AC Milan",
+    "question": "Which club shares the San Siro with AC Milan?",
+    "answer": "Inter Milan",
+    "options": [
+      "Inter Milan",
+      "Juventus",
+      "Atalanta",
+      "Torino"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "",
+    "question": "Who is the all-time top scorer in men's international football?",
+    "answer": "Cristiano Ronaldo",
+    "options": [
+      "Cristiano Ronaldo",
+      "Lionel Messi",
+      "Ali Daei",
+      "Sunil Chhetri"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "",
+    "question": "Who holds the Premier League record for most goals in a 38-game season (36)?",
+    "answer": "Erling Haaland",
+    "options": [
+      "Erling Haaland",
+      "Mohamed Salah",
+      "Alan Shearer",
+      "Harry Kane"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "",
+    "question": "Who is the Premier League's all-time top scorer?",
+    "answer": "Alan Shearer",
+    "options": [
+      "Alan Shearer",
+      "Harry Kane",
+      "Wayne Rooney",
+      "Andy Cole"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "",
+    "question": "Who scored a record 91 goals in the calendar year 2012?",
+    "answer": "Lionel Messi",
+    "options": [
+      "Lionel Messi",
+      "Cristiano Ronaldo",
+      "Gerd Müller",
+      "Radamel Falcao"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "Bayern Munich",
+    "question": "Who set the Bundesliga single-season record of 41 goals in 2020-21?",
+    "answer": "Robert Lewandowski",
+    "options": [
+      "Robert Lewandowski",
+      "Gerd Müller",
+      "Erling Haaland",
+      "Harry Kane"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "",
+    "question": "Who is the only player to win three World Cups?",
+    "answer": "Pelé",
+    "options": [
+      "Pelé",
+      "Cafu",
+      "Ronaldo Nazário",
+      "Franz Beckenbauer"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "Real Madrid",
+    "question": "Who is Real Madrid's all-time top scorer?",
+    "answer": "Cristiano Ronaldo",
+    "options": [
+      "Cristiano Ronaldo",
+      "Karim Benzema",
+      "Raúl",
+      "Alfredo Di Stéfano"
+    ]
+  },
+  {
+    "category": "Player records",
+    "clubTag": "Manchester United",
+    "question": "Who has made the most appearances for Manchester United?",
+    "answer": "Ryan Giggs",
+    "options": [
+      "Ryan Giggs",
+      "Bobby Charlton",
+      "Paul Scholes",
+      "Gary Neville"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Who won Euro 2024?",
+    "answer": "Spain",
+    "options": [
+      "Spain",
+      "England",
+      "France",
+      "Germany"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Who won Euro 2004 against the odds?",
+    "answer": "Greece",
+    "options": [
+      "Greece",
+      "Portugal",
+      "Czech Republic",
+      "Netherlands"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Which nation won Euro 2016?",
+    "answer": "Portugal",
+    "options": [
+      "Portugal",
+      "France",
+      "Germany",
+      "Wales"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Who scored Portugal's extra-time winner in the Euro 2016 final?",
+    "answer": "Eder",
+    "options": [
+      "Eder",
+      "Cristiano Ronaldo",
+      "Nani",
+      "Quaresma"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Who won Euro 2020 (played in 2021)?",
+    "answer": "Italy",
+    "options": [
+      "Italy",
+      "England",
+      "Spain",
+      "Denmark"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Which country did George Weah later become president of?",
+    "answer": "Liberia",
+    "options": [
+      "Liberia",
+      "Ghana",
+      "Senegal",
+      "Cameroon"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Which was the first African nation to reach a men's World Cup semi-final?",
+    "answer": "Morocco",
+    "options": [
+      "Morocco",
+      "Cameroon",
+      "Senegal",
+      "Ghana"
+    ]
+  },
+  {
+    "category": "International",
+    "clubTag": "",
+    "question": "Denmark won Euro 92 after replacing which team?",
+    "answer": "Yugoslavia",
+    "options": [
+      "Yugoslavia",
+      "Soviet Union",
+      "Czechoslovakia",
+      "Romania"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Paris Saint-Germain",
+    "question": "Which club did Neymar leave for PSG in 2017?",
+    "answer": "Barcelona",
+    "options": [
+      "Barcelona",
+      "Santos",
+      "Real Madrid",
+      "Monaco"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Real Madrid",
+    "question": "From which club did Real Madrid sign Zinedine Zidane in 2001?",
+    "answer": "Juventus",
+    "options": [
+      "Juventus",
+      "Bordeaux",
+      "AC Milan",
+      "Marseille"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Barcelona",
+    "question": "Luís Figo's controversial 2000 move was from Barcelona to which club?",
+    "answer": "Real Madrid",
+    "options": [
+      "Real Madrid",
+      "Inter Milan",
+      "Juventus",
+      "Chelsea"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Manchester United",
+    "question": "From which club did Manchester United sign Cristiano Ronaldo in 2003?",
+    "answer": "Sporting CP",
+    "options": [
+      "Sporting CP",
+      "Porto",
+      "Benfica",
+      "Real Madrid"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Trabzonspor",
+    "question": "Which club did Mohamed Salah join in 2026?",
+    "answer": "Trabzonspor",
+    "options": [
+      "Trabzonspor",
+      "Al Ittihad",
+      "Galatasaray",
+      "Roma"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Real Madrid",
+    "question": "Which Manchester City midfielder joined Real Madrid on a free in 2026?",
+    "answer": "Bernardo Silva",
+    "options": [
+      "Bernardo Silva",
+      "Rodri",
+      "Phil Foden",
+      "John Stones"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Inter Miami",
+    "question": "Which club did Lionel Messi join in 2023?",
+    "answer": "Inter Miami",
+    "options": [
+      "Inter Miami",
+      "Al Hilal",
+      "Barcelona",
+      "Newell's Old Boys"
+    ]
+  },
+  {
+    "category": "Transfers",
+    "clubTag": "Tottenham Hotspur",
+    "question": "Gareth Bale left which club for Real Madrid in 2013?",
+    "answer": "Tottenham Hotspur",
+    "options": [
+      "Tottenham Hotspur",
+      "Southampton",
+      "Liverpool",
+      "Arsenal"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Liverpool",
+    "question": "What is Liverpool's home ground?",
+    "answer": "Anfield",
+    "options": [
+      "Anfield",
+      "Goodison Park",
+      "Elland Road",
+      "Villa Park"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Manchester United",
+    "question": "Which ground is nicknamed 'The Theatre of Dreams'?",
+    "answer": "Old Trafford",
+    "options": [
+      "Old Trafford",
+      "Wembley",
+      "Anfield",
+      "St James' Park"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Real Madrid",
+    "question": "What is Real Madrid's stadium?",
+    "answer": "Santiago Bernabéu",
+    "options": [
+      "Santiago Bernabéu",
+      "Metropolitano",
+      "Camp Nou",
+      "Mestalla"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "",
+    "question": "In which city is the Maracanã?",
+    "answer": "Rio de Janeiro",
+    "options": [
+      "Rio de Janeiro",
+      "São Paulo",
+      "Brasília",
+      "Buenos Aires"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Boca Juniors",
+    "question": "Which club plays at La Bombonera?",
+    "answer": "Boca Juniors",
+    "options": [
+      "Boca Juniors",
+      "River Plate",
+      "Racing Club",
+      "Peñarol"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Bayern Munich",
+    "question": "What is Bayern Munich's home stadium?",
+    "answer": "Allianz Arena",
+    "options": [
+      "Allianz Arena",
+      "Signal Iduna Park",
+      "Olympiastadion",
+      "Veltins-Arena"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Celtic",
+    "question": "Which club plays at Celtic Park?",
+    "answer": "Celtic",
+    "options": [
+      "Celtic",
+      "Rangers",
+      "Hibernian",
+      "Aberdeen"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Arsenal",
+    "question": "Which stadium did Arsenal leave in 2006?",
+    "answer": "Highbury",
+    "options": [
+      "Highbury",
+      "White Hart Lane",
+      "Upton Park",
+      "Maine Road"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Borussia Dortmund",
+    "question": "Signal Iduna Park is home to which club?",
+    "answer": "Borussia Dortmund",
+    "options": [
+      "Borussia Dortmund",
+      "Schalke 04",
+      "Bayer Leverkusen",
+      "Werder Bremen"
+    ]
+  },
+  {
+    "category": "Stadiums",
+    "clubTag": "Marseille",
+    "question": "Which club plays at the Stade Vélodrome?",
+    "answer": "Marseille",
+    "options": [
+      "Marseille",
+      "Lyon",
+      "Nice",
+      "Monaco"
+    ]
+  }
+]
